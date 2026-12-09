@@ -1,6 +1,7 @@
 repositories {
     mavenCentral()
-    maven { url 'https://repo.dairy.foundation/releases/'}
+    maven { url 'https://repo.dairy.foundation/releases/' }
+//    maven { url = 'https://mymaven.bylazar.com/releases' }   // <-- add this for Panels
     google() // Needed for androidx
 }
 
@@ -17,4 +18,17 @@ dependencies {
 
     implementation 'com.pedropathing:revhub:3.0.2'
     implementation 'com.pedropathing:tuning:1.0.3'
+
+    implementation 'com.pedropathing.ivy:pedro:1.1.1'
+
+    // Sloth (already pulled in by Pedro tuning, pinned here)
+    implementation 'dev.frozenmilk.sinister:Sloth:0.3.2'
+
+//    implementation 'com.bylazar:fullpanels:1.0.12'      // use the latest from the Panels docs
+
+
+    // Slothboard: FTC Dashboard fork that works with Sloth (@Config scanning)
+    implementation('com.acmerobotics.slothboard:dashboard:0.3.2+0.6.0') {
+        exclude group: 'org.firstinspires.ftc'
+    }
 }
