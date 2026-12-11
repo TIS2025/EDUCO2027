@@ -80,13 +80,18 @@ public class testPaths {
     private static final PoseFactory POSES = PoseFactory.degrees();
 
     public static final Pose START   = POSES.of(52, 8, 180);
-    private static final Pose POINT_1 = POSES.of(10, 22, 270);
-    private static final Pose POINT_2 = POSES.of(42, 136, 0);
+    private static final Pose POINT_11 = POSES.of(14, 18, 280);
+    private static final Pose POINT_1 = POSES.of(13, 18, 280);
+    private static final Pose POINT_2 = POSES.of(42, 136, 15 );
     private static final Pose POINT_3 = POSES.of(10, 116, 0);
 
+    public Path path11() {
+        return Paths.curve(START, POSES.of(23.5281, 32.9415, 0), POINT_11)
+                .linear(START, POINT_11);
+    }
     public Path path1() {
-        return Paths.curve(START, POSES.of(23.5281, 32.9415, 0), POINT_1)
-                .linear(START, POINT_1);
+        return Paths.line(POINT_11, POINT_1)
+                .linear(POINT_11, POINT_1);
     }
 
     public Path path2() {
@@ -101,14 +106,14 @@ public class testPaths {
     }
 
     public Path path3() {
-        return Paths.curve(POINT_2, POSES.of(7.9493, 129.5134, 0), POINT_3)
+            return Paths.curve(POINT_2, POSES.of(7.9493, 129.5134, 15), POINT_3)
                 .linear(POINT_2, POINT_3);
     }
 
-//    public Path path4() {
-//        return Paths.curve(POINT_3, POSES.of(45.5595, 122.4182, 0), POINT_2)
-//                .linear(POINT_3, POINT_2);
-//    }
+    public Path path4() {
+        return Paths.curve(POINT_3, POSES.of(45.5595, 122.4182, 0), POINT_2)
+                .linear(POINT_3, POINT_2);
+    }
 }
 
 

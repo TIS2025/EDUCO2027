@@ -33,8 +33,9 @@ public class line extends LinearOpMode {
     // Autonomous routine
     public Command autoRoutine() {
         return sequential(
-                follow(follower, path1())
-//                follow(follower, path2())
+                follow(follower, path1()),
+                waitMs(2000),
+                follow(follower, path2())
         );
     }
 
@@ -69,7 +70,7 @@ public class line extends LinearOpMode {
         return Paths.line(start, path1).linear(start, path1);
     }
 
-//    public Path path2() {
-//        return Paths.line(point2Start, point2).linear(point2Start, point2);
-//    }
+    public Path path2() {
+        return Paths.line(point2Start, point2).linear(point2Start, point2);
+    }
 }

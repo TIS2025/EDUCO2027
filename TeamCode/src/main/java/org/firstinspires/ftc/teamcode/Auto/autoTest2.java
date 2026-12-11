@@ -68,10 +68,11 @@ public class autoTest2 extends LinearOpMode {
 
                 ),
 
-                new PathCommand(follower, redPath.path1(), 4 ).andThen(
+                new PathCommand(follower, redPath.path11() ),
+
+                new PathCommand(follower, redPath.path1(), 8 ).andThen(
                         Intake()
                 ),
-
 
                 new SequentialCommandGroup(
                         new InstantCommand(()-> robot.intake.setPower(0.8)),
@@ -87,13 +88,13 @@ public class autoTest2 extends LinearOpMode {
                         Shoot(),
 //                        new InstantCommand(()-> robot.deployable.setPosition(0.59)),
                         new InstantCommand(()-> robot.intake.setPower(0.8))
-                ),
-
-                new PathCommand(follower, redPath.path3()),
-
-                new SequentialCommandGroup(
-                        new WaitCommand(4000)
                 )
+
+//                new PathCommand(follower, redPath.path3()),
+//
+//                new SequentialCommandGroup(
+//                        new WaitCommand(4000)
+//                )
 
 //                new PathCommand(follower, redPath.path4()).andThen(
 //                        new InstantCommand(()-> Globals.SH_FAST = 1980),
@@ -111,6 +112,7 @@ public class autoTest2 extends LinearOpMode {
         while (opModeIsActive()) {
             CommandScheduler.getInstance().run();
             follower.update();
+            telemetry.addData("Heading : ", follower.pose().heading());
 //            Pose pose = follower.pose();
 
         }

@@ -118,6 +118,7 @@ public class Tele_V5 extends CommandOpMode {
         follower.manual(powers);
 
         follower.update();
+        telemetry.addData("Pose", Math.toDegrees(follower.pose().heading()));
 
         if (gamepad1.back) {
             schedule(new SequentialCommandGroup(

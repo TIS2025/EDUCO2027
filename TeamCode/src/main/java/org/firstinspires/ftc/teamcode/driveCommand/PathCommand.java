@@ -70,7 +70,7 @@ public class PathCommand extends CommandBase {
             return path;   // default = no cap
         }
 //        return path.with(Constants.ForesightConfig.maxPathSpeed.at(speed));
-        return path.with(Constants.buildForesightConfig().maxPathSpeed.at(speed));
+        return path.with(Constants.foresightConfig.maxPathSpeed.at(speed));
     }
 
     @Override

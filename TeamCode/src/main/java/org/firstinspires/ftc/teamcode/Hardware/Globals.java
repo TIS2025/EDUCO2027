@@ -17,13 +17,13 @@ public class Globals {
     public static double NOMINAL_VOLTAGE = 12;
 
     public static double IP_INIT = 0;
-    public static double IP_FAST = 0.9;
+    public static double IP_FAST = 0.8;
     public static double IP_SLOW = 0.5;
     public static double IP_REVERSE = -0.8;
 
     public static double FP_INIT = 0;
     public static double FP_REVERSE = -0.8;
-    public static double FP_FAST = 0.9;
+    public static double FP_FAST = 0.8;
     public static double FP_SLOW = 0.5;
 
     public static double FR_STOP = 0;
@@ -40,11 +40,11 @@ public class Globals {
     public static double ST_FULL = 0.3;
 
     public static double SH_INIT = 0;
-    public static double SH_FAST = 2025;
-    public static double SH_SLOW = 2025;
+    public static double SH_FAST = 2010;
+    public static double SH_SLOW = 2010;
 
-    public static double HO_FAST = 0.38;
-    public static double HO_SLOW = 0.38;
+    public static double HO_FAST = 0.35;
+    public static double HO_SLOW = 0.35;
 
     public static double FPD_INIT = 0.05;
     public static double FPD_LOW = 0.59;
